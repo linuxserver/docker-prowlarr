@@ -1,5 +1,5 @@
 NAME                                                         VERSION           TYPE                    
-AngleSharp                                                   1.11.1            dotnet  (+5 duplicates)  
+AngleSharp                                                   1.11.3            dotnet  (+5 duplicates)  
 AngleSharp.Xml                                               1.4.0             dotnet  (+5 duplicates)  
 BouncyCastle.Cryptography                                    2.7.0             dotnet  (+5 duplicates)  
 Dapper                                                       2.1.100           dotnet  (+5 duplicates)  
@@ -83,7 +83,7 @@ System.Diagnostics.EventLog                                  10.0.16           d
 System.IO.FileSystem.AccessControl                           5.0.0             dotnet  (+5 duplicates)  
 System.Security.Cryptography.Pkcs                            10.0.16           dotnet  (+4 duplicates)  
 System.ServiceProcess.ServiceController                      10.0.16           dotnet  (+7 duplicates)  
-YamlDotNet                                                   18.1.1            dotnet  (+5 duplicates)  
+YamlDotNet                                                   18.1.2            dotnet  (+5 duplicates)  
 acl-libs                                                     2.3.2-r1          apk                      
 alpine-baselayout                                            3.7.2-r1          apk                      
 alpine-baselayout-data                                       3.7.2-r1          apk                      
